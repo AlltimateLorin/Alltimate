@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Estimate | ALLTIMATE $ROOFING</title>
+  <meta name="description" content="Cleveland & Chattanooga TN — Free roof & exterior inspections and same-day estimates.">
+  <style>
+    :root{
+      --bg:#0b0b0c; --card:#121214; --accent:#ffd500; --text:#f6f7f8; --muted:#a8a8ad;
+      --radius:16px; --pad:20px; --pad-lg:28px; --border:1px solid rgba(255,255,255,.10);
+      --focus:0 0 0 3px rgba(255,213,0,.35);
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:radial-gradient(1200px 800px at 120% -10%,rgba(255,213,0,.08),transparent 60%),
+                     radial-gradient(1000px 700px at -10% 110%,rgba(255,213,0,.06),transparent 60%), var(--bg);
+         color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Arial}
+    .main-container{display:flex;align-items:center;justify-content:center;min-height:100vh;padding:32px}
+    .form-wrapper{width:100%;max-width:880px;background:var(--card);border:var(--border);border-radius:20px;
+                  box-shadow:0 12px 30px rgba(0,0,0,.35);padding:0;overflow:hidden}
+    .brand{display:flex;flex-direction:column;align-items:center;gap:10px;padding:22px;border-bottom:var(--border);
+           background:linear-gradient(180deg,rgba(255,213,0,.06),transparent)}
+    .logo-text{display:inline-block;background:var(--accent);color:#111;font-weight:900;letter-spacing:.08em;
+               padding:10px 18px;border-radius:14px;box-shadow:inset 0 0 0 2px #1119}
+    .sub{color:var(--muted);font-size:.95rem}
+    .content{display:grid;grid-template-columns:1fr 1fr;gap:0}
+    @media (max-width:900px){.content{grid-template-columns:1fr}}
+
+    .left{padding:var(--pad-lg)}
+    .title{margin:0 0 10px;font-size:1.6rem}
+    .desc{margin:0 0 18px;color:var(--muted)}
+
+    form{padding:var(--pad-lg);border-left:var(--border)}
+    @media (max-width:900px){form{border-left:none;border-top:var(--border)}}
+    .form-group{margin-bottom:14px}
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    @media (max-width:600px){.grid{grid-template-columns:1fr}}
+    label{display:block;margin:4px 0 6px;font-weight:700}
+    .hint{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+    input,select,textarea{
+      width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.14);
+      background:#0f0f11;color:var(--text)
+    }
+    input:focus,select:focus,textarea:focus{outline:none;box-shadow:var(--focus);border-color:rgba(255,213,0,.55)}
+
+    .consent{display:flex;gap:10px;align-items:center;margin-top:6px}
+    .submit-btn{width:100%;border-radius:14px;background:var(--accent);color:#111;font-weight:900;
+                padding:14px 16px;border:none;cursor:pointer}
+    .submit-btn:disabled{opacity:.6;cursor:not-allowed}
+
+    .success,.error{display:none;margin-top:12px;padding:12px;border-radius:12px}
+    .success{background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35)}
+    .error{background:rgba(239,68,68,.12);border:1px solid rgba(239,68,68,.35)}
+    .privacy-links{text-align:center;color:var(--muted);margin-top:10px}
+    .privacy-links a{color:var(--accent);text-decoration:none}
+    .privacy-links a:hover{text-decoration:underline}
+  </style>
+</head>
+<body>
+  <div class="main-container">
+    <div class="form-wrapper">
+      <!-- Header / “Logo” wordmark -->
+      <div class="brand">
+        <div class="logo-text">ALLTIMATE $ROOFING</div>
+        <div class="sub">Cleveland & Chattanooga, Tennessee • Free Inspections</div>
+      </div>
+
+      <div class="content">
+        <!-- Left panel -->
+        <div class="left">
+          <h2 class="title">Free Roof & Exterior Estimate</h2>
+          <p class="desc">Fill this out and we’ll reach out to schedule your free inspection. Required fields are marked with *</p>
+          <ul class="desc" style="padding-left:18px;line-height:1.6">
+            <li>Full roof/attic inspection</li>
+            <li>Photos + written summary</li>
+            <li>Clear, line-item estimate</li>
+            <li>Options: repair vs. replace</li>
+          </ul>
+        </div>
+
+        <!-- Form -->
+        <form id="leadForm" action="https://formspree.io/f/xeopljay" method="POST" novalidate>
+          <!-- Redirect after submit -->
+          <input type="hidden" name="_redirect" value="thank-you.html" />
+          <input type="text" name="bot-field" style="position:absolute;left:-9999px" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+          <div class="grid">
+            <div class="form-group">
+              <label for="first">First Name*</label>
+              <input type="text" id="first" name="first_name" required autocomplete="given-name" />
+            </div>
+            <div class="form-group">
+              <label for="last">Last Name*</label>
+              <input type="text" id="last" name="last_name" required autocomplete="family-name" />
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="form-group">
+              <label for="phone">Phone*</label>
+              <input type="tel" id="phone" name="phone" placeholder="(423) 599-1019" required inputmode="tel" autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email (Optional)</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" />
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="form-group">
+              <label for="addr">Service Address (Optional)</label>
+              <input type="text" id="addr" name="address" autocomplete="street-address" />
+            </div>
+            <div class="form-group">
+              <label for="city">City (Optional)</label>
+              <input type="text" id="city" name="city" autocomplete="address-level2" />
+            </div>
+          </div>
+
+          <div class="grid">
+            <div class="form-group">
+              <label for="zip">ZIP (Optional)</label>
+              <input type="text" id="zip" name="zip" inputmode="numeric" pattern="\d{5}" placeholder="#####" />
+              <div class="hint">5 digits only</div>
+            </div>
+            <div class="form-group">
+              <label for="service">Service</label>
+              <select id="service" name="service">
+                <option value="">Select…</option>
+                <option>Roofing</option>
+                <option>Siding</option>
+                <option>Gutters</option>
+                <option>Windows</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Notes (Optional)</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Ex: insurance claim, leak by chimney, timeline, etc."></textarea>
+          </div>
+
+          <div class="consent">
+            <input type="checkbox" id="consent" name="consent" required />
+            <label for="consent" class="hint">I agree to be contacted about my request.</label>
+          </div>
+
+          <button type="submit" class="submit-btn" id="submitBtn">Request My Free Estimate</button>
+
+          <div id="success" class="success">Thanks! We got your request.</div>
+          <div id="error" class="error">Something went wrong. Please try again.</div>
+
+          <div class="privacy-links">
+            <a href="#">Privacy Policy</a> • <a href="#">Terms</a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Phone mask (###) ###-####
+    const phone = document.getElementById('phone');
+    phone.addEventListener('input', () => {
+      let v = phone.value.replace(/\D/g,'').slice(0,10);
+      const p = v.match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
+      phone.value = !p[2] ? p[1] : '('+p[1]+') '+p[2]+(p[3] ? '-'+p[3] : '');
+    });
+
+    // Client-side validation before Formspree submit
+    const form = document.getElementById('leadForm');
+    const ok = document.getElementById('success');
+    const err = document.getElementById('error');
+
+    function validEmail(x){ return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(x); }
+
+    form.addEventListener('submit', async (e) => {
+      // Quick checks (email & zip formats if present)
+      const email = document.getElementById('email').value.trim();
+      const zip = document.getElementById('zip').value.trim();
+      if (email && !validEmail(email)) { e.preventDefault(); err.style.display='block'; err.textContent='Please enter a valid email.'; return; }
+      if (zip && !/^\d{5}$/.test(zip)) { e.preventDefault(); err.style.display='block'; err.textContent='ZIP must be 5 digits.'; return; }
+      // Let browser required fields enforce the rest (first/last/phone/consent)
+      // Formspree handles HTTPS transport encryption automatically.
+    });
+  </script>
+</body>
+</html>
